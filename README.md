@@ -21,7 +21,7 @@
 | ⏸️ **Pausa com um clique** | De qualquer um dos dois PCs, ou com `Ctrl + Alt + Q`. |
 | ⚡ **Conexão direta** | Com um PC no cabo e o Wi-Fi dele livre, os dois conversam sem passar pelo roteador. |
 | 🚦 **Passa na frente** | O mouse tem prioridade na rede, para um download não deixar tudo lento. |
-| 🔄 **Atualiza o outro PC** | Você atualiza um, e o outro recebe o aviso quando estão conectados. |
+| 🔄 **Avisa quando sai versão nova** | Você atualiza um PC com um clique, e o outro recebe dele, sem baixar de novo. |
 
 ## Como começar
 
@@ -34,7 +34,8 @@ Você faz isso uma vez. Depois os dois PCs se reconectam sozinhos.
 
 ## Seus PCs continuam seus
 
-- **Fica na sua rede.** O Gust não pede conta e não usa nuvem.
+- **Fica na sua rede.** Mouse, teclado e arquivos não saem dela. O Gust não pede conta e não usa nuvem.
+- **Internet, só para atualizar.** Uma vez por dia o Gust pergunta a esta página qual é a última versão. Nada do que você faz é enviado, e dá para desligar nas Configurações.
 - **Só entra quem você deixa.** Alguém precisa aceitar no outro PC, e um código de 6 números confirma que é ele mesmo.
 - **Tudo criptografado.** Mouse, teclado e arquivos passam protegidos de um PC para o outro.
 - **Atualização assinada.** Se o arquivo foi alterado por outra pessoa, o Gust recusa.
@@ -45,6 +46,12 @@ Você faz isso uma vez. Depois os dois PCs se reconectam sozinhos.
 - Os dois na mesma rede, por cabo ou Wi-Fi.
 
 ## Perguntas comuns
+
+<details>
+<summary><b>Como eu atualizo?</b></summary>
+<br>
+O Gust avisa quando sai uma versão nova, e você escolhe quando atualizar. Se o seu é o 1.4.2 ou mais antigo, baixe o Gust por esta página uma última vez e abra.
+</details>
 
 <details>
 <summary><b>O Windows avisou que o programa é desconhecido. É normal?</b></summary>
