@@ -7,8 +7,10 @@
   Sem cabo, sem trocar nada de lugar.
 </p>
 
-> [!NOTE]
-> O Gust ainda está em teste. O primeiro download vai aparecer em [Releases](../../releases).
+<p align="center">
+  <a href="https://github.com/sousxa/gust-app/releases/latest/download/Gust.exe"><img src="imagens/baixar.svg" alt="Baixar o Gust para Windows" width="300"></a><br>
+  <sub>Grátis · 78 MB · instale nos dois PCs · <a href="../../releases">todas as versões</a></sub>
+</p>
 
 ## O que ele faz
 
@@ -47,7 +49,13 @@ Você faz isso uma vez. Depois os dois PCs se reconectam sozinhos.
 <details>
 <summary><b>O Windows avisou que o programa é desconhecido. É normal?</b></summary>
 <br>
-Pode acontecer na primeira vez, porque o Gust ainda não tem o certificado pago que tira esse aviso. Baixe só por esta página.
+Pode acontecer na primeira vez, porque o Gust ainda não tem o certificado pago que tira esse aviso. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Baixe só por esta página.
+</details>
+
+<details>
+<summary><b>Os dois PCs não se acharam. E agora?</b></summary>
+<br>
+Veja se os dois estão na mesma rede e com o Gust aberto. Se o Windows perguntou sobre a rede na primeira vez, o Gust precisa da permissão em <b>redes privadas</b>.
 </details>
 
 <details>
