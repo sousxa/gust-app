@@ -22,6 +22,7 @@
 | 🔒 **Bloqueia os dois** | Um `Win + L` pode bloquear os dois PCs de uma vez. Você liga nas Configurações. |
 | ⚡ **Conexão direta** | Com um PC no cabo e o Wi-Fi dele livre, os dois conversam sem passar pelo roteador. |
 | 🚦 **Passa na frente** | O mouse tem prioridade na rede, para um download não deixar tudo lento. |
+| 💬 **Ouve você** | Conte um problema, com imagem ou vídeo, ou dê de 1 a 5 estrelas, dentro do próprio Gust. |
 | 🔄 **Avisa quando sai versão nova** | Você atualiza um PC com um clique, e o outro recebe dele, sem baixar de novo. |
 
 ## Como começar
@@ -36,7 +37,8 @@ Você faz isso uma vez. Depois os dois PCs se reconectam sozinhos.
 ## Seus PCs continuam seus
 
 - **Fica na sua rede.** Mouse, teclado e arquivos não saem dela. O Gust não pede conta e não usa nuvem.
-- **Internet, só para atualizar.** Uma vez por dia o Gust pergunta a esta página qual é a última versão. Nada do que você faz é enviado, e dá para desligar nas Configurações.
+- **Internet, só para duas coisas.** Uma vez por dia o Gust pergunta a esta página qual é a última versão, e dá para desligar nas Configurações. E, se você quiser, leva o que você enviar em **Ajuda e opinião**.
+- **Relato só com o seu clique.** Vai o texto, os arquivos que você escolher e, se deixar ligado, detalhes técnicos que dá para ver antes: nunca o que você digitou ou copiou, nem o nome dos seus PCs. Só quem faz o Gust vê.
 - **Só entra quem você deixa.** Alguém precisa aceitar no outro PC, e um código de 6 números confirma que é ele mesmo.
 - **Tudo criptografado.** Mouse, teclado e arquivos passam protegidos de um PC para o outro.
 - **Atualização assinada.** Se o arquivo foi alterado por outra pessoa, o Gust recusa.
@@ -58,6 +60,12 @@ O Gust avisa quando sai uma versão nova, e você escolhe quando atualizar. Se o
 <summary><b>O Windows avisou que o programa é desconhecido. É normal?</b></summary>
 <br>
 Pode acontecer na primeira vez, porque o Gust ainda não tem o certificado pago que tira esse aviso. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Baixe só por esta página.
+</details>
+
+<details>
+<summary><b>Como eu conto um problema?</b></summary>
+<br>
+No Início do Gust, clique em <b>Ajuda e opinião</b> e depois em <b>Relatar um problema</b>. Não precisa de conta. Se quiser resposta, deixe um e-mail ou WhatsApp.
 </details>
 
 <details>
