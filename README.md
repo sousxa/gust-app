@@ -20,6 +20,7 @@
 | 📋 **Copia aqui, cola lá** | Texto, imagens, arquivos e pastas inteiras. |
 | ⏸️ **Pausa com um clique** | De qualquer um dos dois PCs, ou com `Ctrl + Alt + Q`. |
 | 🔒 **Bloqueia os dois** | Um `Win + L` pode bloquear os dois PCs de uma vez. Você liga nas Configurações. |
+| 🔑 **Desbloqueia sem trocar de teclado** | Digite a senha do outro PC na tela de bloqueio dele. Você liga nas Configurações. |
 | ⚡ **Conexão direta** | Com um PC no cabo e o Wi-Fi dele livre, os dois conversam sem passar pelo roteador. |
 | 🚦 **Passa na frente** | O mouse tem prioridade na rede, para um download não deixar tudo lento. |
 | 💬 **Ouve você** | Conte um problema, com imagem ou vídeo, ou dê de 1 a 5 estrelas, dentro do próprio Gust. |
