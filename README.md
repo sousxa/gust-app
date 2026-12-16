@@ -9,19 +9,19 @@
 
 <p align="center">
   <a href="https://github.com/sousxa/gust-app/releases/latest/download/Gust.exe"><img src="imagens/baixar.svg" alt="Baixar o Gust para Windows" width="300"></a><br>
-  <sub>Grátis · 78 MB · instale nos dois PCs · <a href="../../releases">todas as versões</a></sub>
+  <sub>Grátis · 78 MB · instale em cada PC · <a href="../../releases">todas as versões</a></sub>
 </p>
 
 ## O que ele faz
 
 | | |
 |---|---|
-| 🖱️ **Um mouse, dois PCs** | O cursor atravessa de uma tela para a outra, como se fossem dois monitores do mesmo computador. |
+| 🖱️ **Um mouse, todos os PCs** | O cursor atravessa de uma tela para a outra, como se fossem monitores do mesmo computador. Conecte quantos PCs quiser e arraste cada um para o lugar dele na mesa. |
 | 📋 **Copia aqui, cola lá** | Texto, imagens, arquivos e pastas inteiras. |
-| ⏸️ **Pausa com um clique** | De qualquer um dos dois PCs, ou com `Ctrl + Alt + Q`. |
-| 🔒 **Bloqueia os dois** | Um `Win + L` pode bloquear os dois PCs de uma vez. Você liga nas Configurações. |
+| ⏸️ **Pausa com um clique** | De qualquer um dos PCs, ou com `Ctrl + Alt + Q`. |
+| 🔒 **Bloqueia todos** | Um `Win + L` pode bloquear todos os PCs de uma vez. Você liga nas Configurações. |
 | 🔑 **Desbloqueia sem trocar de teclado** | Digite a senha do outro PC na tela de bloqueio dele. Você liga nas Configurações. |
-| ⚡ **Conexão direta** | Com um PC no cabo e o Wi-Fi dele livre, os dois conversam sem passar pelo roteador. |
+| ⚡ **Conexão direta** | Com um PC no cabo e o Wi-Fi dele livre, os dois conversam sem passar pelo roteador. Vale para um par de PCs por vez. |
 | 🚦 **Passa na frente** | O mouse tem prioridade na rede, para um download não deixar tudo lento. |
 | 💬 **Ouve você** | Conte um problema, com imagem ou vídeo, ou dê de 1 a 5 estrelas, dentro do próprio Gust. |
 | 🔄 **Avisa quando sai versão nova** | Você atualiza um PC com um clique, e o outro recebe dele, sem baixar de novo. |
@@ -33,7 +33,7 @@
   <img src="imagens/passos-claro.png" alt="Três passos: 1, diga em cada PC onde está o mouse. 2, digite o código que aparece no outro PC. 3, arraste as telas para a posição em que ficam na mesa." width="100%">
 </picture>
 
-Você faz isso uma vez. Depois os dois PCs se reconectam sozinhos.
+Você faz isso uma vez. Depois os PCs se reconectam sozinhos. Para pôr mais um, clique em **Adicionar PC** no PC do mouse.
 
 ## Seus PCs continuam seus
 
@@ -46,8 +46,8 @@ Você faz isso uma vez. Depois os dois PCs se reconectam sozinhos.
 
 ## O que precisa
 
-- Dois PCs com Windows 10 (versão 2004 ou mais nova) ou Windows 11, de 64 bits.
-- Os dois na mesma rede, por cabo ou Wi-Fi.
+- Dois ou mais PCs com Windows 10 (versão 2004 ou mais nova) ou Windows 11, de 64 bits.
+- Todos na mesma rede, por cabo ou Wi-Fi.
 
 ## Perguntas comuns
 
@@ -70,15 +70,15 @@ No Início do Gust, clique em <b>Ajuda e opinião</b> e depois em <b>Relatar um 
 </details>
 
 <details>
-<summary><b>Os dois PCs não se acharam. E agora?</b></summary>
+<summary><b>Os PCs não se acharam. E agora?</b></summary>
 <br>
-Veja se os dois estão na mesma rede e com o Gust aberto. Se o Windows perguntou sobre a rede na primeira vez, o Gust precisa da permissão em <b>redes privadas</b>.
+Veja se todos estão na mesma rede e com o Gust aberto. Se o Windows perguntou sobre a rede na primeira vez, o Gust precisa da permissão em <b>redes privadas</b>.
 </details>
 
 <details>
 <summary><b>O mouse está engasgando. O que eu faço?</b></summary>
 <br>
-Veja o Início do Gust: ele avisa quando a rede está cheia. Pausar downloads nos dois PCs costuma ajudar. Cabo de rede também.
+Veja o Início do Gust: ele avisa quando a rede está cheia. Pausar downloads nos PCs costuma ajudar. Cabo de rede também.
 </details>
 
 <details>
