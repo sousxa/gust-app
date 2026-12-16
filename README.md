@@ -12,6 +12,23 @@
   <sub>Grátis · 78 MB · instale em cada PC · <a href="../../releases">todas as versões</a></sub>
 </p>
 
+## Veja funcionando
+
+<p align="center">
+  <img src="imagens/passa.gif" alt="Animação: o cursor sai pela borda da tela do escritório e aparece na tela do notebook." width="100%">
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="imagens/copia.gif" alt="Animação: um arquivo copiado no escritório é colado no notebook."></td>
+    <td width="50%"><img src="imagens/pausa.gif" alt="Animação: o atalho Ctrl + Alt + Q pausa, o mouse volta para o escritório, e um clique em Continuar traz tudo de volta."></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="imagens/bloqueia.gif" alt="Animação: Win + L bloqueia os três PCs de uma vez."></td>
+    <td width="50%"><img src="imagens/senha.gif" alt="Animação: a senha do notebook bloqueado é digitada com o teclado do escritório."></td>
+  </tr>
+</table>
+
 ## O que ele faz
 
 | | |
@@ -34,6 +51,10 @@
 </picture>
 
 Você faz isso uma vez. Depois os PCs se reconectam sozinhos. Para pôr mais um, clique em **Adicionar PC** no PC do mouse.
+
+<p align="center">
+  <img src="imagens/adicionar.gif" alt="Animação: o código que aparece no PC da sala é digitado no escritório, e a tela dele é arrastada para o lugar no mapa." width="80%">
+</p>
 
 ## Seus PCs continuam seus
 
