@@ -19,6 +19,7 @@
 | 🖱️ **Um mouse, dois PCs** | O cursor atravessa de uma tela para a outra, como se fossem dois monitores do mesmo computador. |
 | 📋 **Copia aqui, cola lá** | Texto, imagens, arquivos e pastas inteiras. |
 | ⏸️ **Pausa com um clique** | De qualquer um dos dois PCs, ou com `Ctrl + Alt + Q`. |
+| 🔒 **Bloqueia os dois** | Um `Win + L` pode bloquear os dois PCs de uma vez. Você liga nas Configurações. |
 | ⚡ **Conexão direta** | Com um PC no cabo e o Wi-Fi dele livre, os dois conversam sem passar pelo roteador. |
 | 🚦 **Passa na frente** | O mouse tem prioridade na rede, para um download não deixar tudo lento. |
 | 🔄 **Avisa quando sai versão nova** | Você atualiza um PC com um clique, e o outro recebe dele, sem baixar de novo. |
