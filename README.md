@@ -27,6 +27,9 @@
     <td width="50%"><img src="imagens/bloqueia.gif" alt="Animação: Win + L bloqueia os três PCs de uma vez."></td>
     <td width="50%"><img src="imagens/senha.gif" alt="Animação: a senha do notebook bloqueado é digitada com o teclado do escritório."></td>
   </tr>
+  <tr>
+    <td colspan="2"><img src="imagens/jogo.gif" alt="Animação: com o modo jogo ligado, a mira encosta na borda da tela e não passa para o notebook. Ctrl + Alt + J desliga, e o mouse volta a passar." width="100%"></td>
+  </tr>
 </table>
 
 ## O que ele faz
@@ -36,6 +39,7 @@
 | 🖱️ **Um mouse, todos os PCs** | O cursor atravessa de uma tela para a outra, como se fossem monitores do mesmo computador. Conecte quantos PCs quiser e arraste cada um para o lugar dele na mesa. |
 | 📋 **Copia aqui, cola lá** | Texto, imagens, arquivos e pastas inteiras. |
 | ⏸️ **Pausa com um clique** | De qualquer um dos PCs, ou com `Ctrl + Alt + Q`. |
+| 🎮 **Modo jogo** | O mouse não escapa para o outro PC no meio da partida. Liga sozinho em jogos de tela cheia, ou com `Ctrl + Alt + J`. |
 | 🔒 **Bloqueia todos** | Um `Win + L` pode bloquear todos os PCs de uma vez. Você liga nas Configurações. |
 | 🔑 **Desbloqueia sem trocar de teclado** | Digite a senha do outro PC na tela de bloqueio dele. Você liga nas Configurações. |
 | ⚡ **Conexão direta** | Com um PC no cabo e o Wi-Fi dele livre, os dois conversam sem passar pelo roteador. Vale para um par de PCs por vez. |
