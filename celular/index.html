@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; base-uri 'none'; form-action 'none'">
 <title>Gust</title>
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
@@ -14,7 +14,7 @@
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#202020">
 <link rel="apple-touch-icon" href="icone.png">
 <link rel="icon" href="icone.png">
-<link rel="stylesheet" href="tela.e7a81660.css">
+<link rel="stylesheet" href="tela.ee50f433.css">
 </head>
 <body>
 <svg hidden aria-hidden="true">
@@ -31,6 +31,16 @@
   <symbol id="i-antes" viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14l-11-7z" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-depois" viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-tocar" viewBox="0 0 24 24"><path d="M3 5v14l9-7zM14.500 5h2.500v14h-2.500zM19 5h2.500v14H19z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.500v15l12-7.500z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-parar" viewBox="0 0 24 24"><path d="M6.500 5h4v14h-4zM13.500 5h4v14h-4z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-caixa" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="14" r="3"/><path d="M12 7h.01"/></symbol>
+  <symbol id="i-fone" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5.500A1.500 1.500 0 0 1 4 18.500zM20 14h-3v6h1.500a1.500 1.500 0 0 0 1.500-1.500z"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><path d="M3 5h18v12H3zM8 21h8"/></symbol>
+  <symbol id="i-cabo" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></symbol>
+  <symbol id="i-bt" viewBox="0 0 24 24"><path d="m7 8 10 8-5 4V4l5 4-10 8"/></symbol>
+  <symbol id="i-mixer" viewBox="0 0 24 24"><path d="M6 4v5M6 13v7M12 4v9M12 17v3M18 4v3M18 11v9M4 11h4M10 15h4M16 9h4"/></symbol>
+  <symbol id="i-ir" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-certo" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
   <symbol id="i-ajustes" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.4"/><circle cx="8" cy="17" r="2.4"/></symbol>
   <symbol id="i-voltar" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
   <symbol id="i-baixo" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
@@ -88,13 +98,34 @@
     <button id="b-teclado" aria-pressed="false"><svg aria-hidden="true"><use href="#i-teclado"/></svg><span>Teclado</span></button>
     <button id="b-discord" aria-label="Som do Discord: muta ou volta o som e o microfone"><svg aria-hidden="true"><use href="#i-discord"/></svg><span>Discord</span></button>
   </nav>
-  <section id="musica" class="corpo rola" hidden>
+  <section id="musica" class="corpo simples" hidden>
+   <div id="m-tela">
+    <div id="m-capa"><div class="capa"><svg aria-hidden="true"><use href="#i-musica"/></svg><img id="m-img" alt="" hidden></div></div>
+    <div id="m-faixa">
+      <h2 id="m-titulo" role="status">Lendo a música do PC...</h2>
+      <p class="sub"><span id="m-artista"></span><span id="m-prog"></span></p>
+      <div id="m-tempo" hidden><input id="m-pos" type="range" min="0" max="1" step="1" value="0" aria-label="Posição da música"><p class="sub"><span id="m-agora"></span><span id="m-total"></span></p></div>
+    </div>
     <div class="tocador" role="group" aria-label="Música">
       <button id="m-antes" aria-label="Música anterior"><svg aria-hidden="true"><use href="#i-antes"/></svg></button>
-      <button id="m-tocar" aria-label="Tocar ou pausar"><svg aria-hidden="true"><use href="#i-tocar"/></svg></button>
+      <button id="m-tocar" aria-label="Tocar ou pausar"><svg aria-hidden="true"><use id="m-tocar-i" href="#i-tocar"/></svg></button>
       <button id="m-depois" aria-label="Próxima música"><svg aria-hidden="true"><use href="#i-depois"/></svg></button>
     </div>
-    <div class="cartao"><h2>Volume</h2><p id="sem-som" role="status"></p><div id="volumes"></div></div>
+    <div id="m-mais">
+      <button id="b-saida" class="leva"><svg aria-hidden="true"><use id="saida-i" href="#i-caixa"/></svg><span id="saida-t">Onde tocar</span><svg aria-hidden="true"><use href="#i-ir"/></svg></button>
+      <button id="b-mixer" class="leva"><svg aria-hidden="true"><use href="#i-mixer"/></svg><span>Volume de cada programa</span><svg aria-hidden="true"><use href="#i-ir"/></svg></button>
+    </div>
+   </div>
+   <div id="m-mixer" class="dentro" hidden>
+    <div class="volta"><button class="ico" data-volta aria-label="Voltar para a música"><svg aria-hidden="true"><use href="#i-voltar"/></svg></button><h2>Volume</h2></div>
+    <div class="cartao"><p id="sem-som" role="status"></p><div id="volumes"></div></div>
+   </div>
+   <div id="m-saidas" class="dentro" hidden>
+    <div class="volta"><button class="ico" data-volta aria-label="Voltar para a música"><svg aria-hidden="true"><use href="#i-voltar"/></svg></button><h2>Onde tocar</h2></div>
+    <p class="nota">Muda o som do PC inteiro.</p>
+    <div id="saidas"></div>
+    <p id="saida-aviso" class="nota" role="status"></p>
+   </div>
   </section>
   <nav id="abas" aria-label="Partes do Gust" hidden>
     <button data-aba="controle" aria-current="page"><svg aria-hidden="true"><use href="#i-seta"/></svg><span>Controle</span></button>
@@ -122,7 +153,7 @@
     <p id="versao" class="versao"></p>
   </section>
 </main>
-<script src="web.83721b18.js"></script>
-<script src="tela.aa200b14.js"></script>
+<script src="web.70f0261a.js"></script>
+<script src="tela.cd5bd8d4.js"></script>
 </body>
 </html>
