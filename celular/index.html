@@ -10,11 +10,11 @@
 <meta name="format-detection" content="telephone=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Gust">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F3F3">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#202020">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
 <link rel="apple-touch-icon" href="icone.png">
 <link rel="icon" href="icone.png">
-<link rel="stylesheet" href="tela.b47619e4.css">
+<link rel="stylesheet" href="tela.506f3896.css">
 </head>
 <body>
 <svg hidden aria-hidden="true">
@@ -49,6 +49,12 @@
   <symbol id="i-sumiu" viewBox="0 0 24 24"><path d="M3 5h18v12H3zM8 21h8M9 8l6 6M15 8l-6 6"/></symbol>
   <symbol id="i-versao" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
   <symbol id="i-celular" viewBox="0 0 24 24"><path d="M7 2h10v20H7zM10 10l4 4M14 10l-4 4"/></symbol>
+  <symbol id="i-lista" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h9"/></symbol>
+  <symbol id="i-mistura" viewBox="0 0 24 24"><path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
+  <symbol id="i-repete" viewBox="0 0 24 24"><path d="M4 12V9a3 3 0 0 1 3-3h13M17 3l3 3-3 3M20 12v3a3 3 0 0 1-3 3H4M7 21l-3-3 3-3"/></symbol>
+  <symbol id="i-amo" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-auto" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></symbol>
 </svg>
 
 <main id="inicio" class="cheia pontas">
@@ -98,39 +104,41 @@
     <button id="b-teclado" aria-pressed="false"><svg aria-hidden="true"><use href="#i-teclado"/></svg><span>Teclado</span></button>
     <button id="b-discord" aria-label="Som do Discord: muta ou volta o som e o microfone"><svg aria-hidden="true"><use href="#i-discord"/></svg><span>Discord</span></button>
   </nav>
-  <section id="musica" class="corpo simples" hidden>
+  <section id="musica" class="corpo" hidden>
    <div id="m-tela">
+    <button id="b-fonte" class="chip press" hidden><svg aria-hidden="true"><use id="fonte-i" href="#i-musica"/></svg><span id="fonte-t"></span><svg aria-hidden="true"><use href="#i-ir"/></svg></button>
     <div id="m-capa"><div class="capa"><svg aria-hidden="true"><use href="#i-musica"/></svg><img id="m-img" alt="" hidden></div></div>
-    <div id="m-faixa">
-      <h2 id="m-titulo" role="status">Lendo a música do PC...</h2>
-      <p class="sub"><span id="m-artista"></span><span id="m-prog"></span></p>
-      <div id="m-tempo" hidden><input id="m-pos" type="range" min="0" max="1" step="1" value="0" aria-label="Posição da música"><p class="sub"><span id="m-agora"></span><span id="m-total"></span></p></div>
-    </div>
-    <div class="tocador" role="group" aria-label="Música">
-      <button id="m-antes" aria-label="Música anterior"><svg aria-hidden="true"><use href="#i-antes"/></svg></button>
+    <div class="nome"><div><h2 id="m-titulo" role="status"><span>Lendo a música do PC...</span></h2><p id="m-artista" class="sub"></p></div><button id="b-amei" class="ico" aria-label="Curtir no Spotify" aria-pressed="false" hidden><svg aria-hidden="true"><use href="#i-amo"/></svg></button></div>
+    <div id="m-tempo" hidden><input id="m-pos" class="fio" type="range" min="0" max="1" step="1" value="0" aria-label="Posição da música"><p class="sub"><span id="m-agora"></span><span id="m-total"></span></p></div>
+    <div class="tocador" id="tocador" role="group" aria-label="Música">
+      <button id="b-mistura" aria-label="Ordem aleatória" aria-pressed="false" hidden><svg aria-hidden="true"><use href="#i-mistura"/></svg></button>
+      <button id="m-antes" class="maior" aria-label="Música anterior"><svg aria-hidden="true"><use href="#i-antes"/></svg></button>
       <button id="m-tocar" aria-label="Tocar ou pausar"><svg aria-hidden="true"><use id="m-tocar-i" href="#i-tocar"/></svg></button>
-      <button id="m-depois" aria-label="Próxima música"><svg aria-hidden="true"><use href="#i-depois"/></svg></button>
+      <button id="m-depois" class="maior" aria-label="Próxima música"><svg aria-hidden="true"><use href="#i-depois"/></svg></button>
+      <button id="b-repete" aria-label="Repetir" aria-pressed="false" hidden><svg aria-hidden="true"><use href="#i-repete"/></svg><span id="rep-um" hidden>1</span></button>
     </div>
-    <div id="m-mais">
-      <button id="b-saida" class="leva"><svg aria-hidden="true"><use id="saida-i" href="#i-caixa"/></svg><span id="saida-t">Onde tocar</span><svg aria-hidden="true"><use href="#i-ir"/></svg></button>
-      <button id="b-mixer" class="leva"><svg aria-hidden="true"><use href="#i-mixer"/></svg><span>Volume de cada programa</span><svg aria-hidden="true"><use href="#i-ir"/></svg></button>
+    <button id="b-seguir" class="leva press" hidden><span class="mini" id="seguir-mini"></span><span><small id="seguir-s"></small><b id="seguir-t"></b></span><svg aria-hidden="true"><use href="#i-ir"/></svg></button>
+    <div class="extra">
+      <button id="b-listas" class="press" hidden><svg aria-hidden="true"><use href="#i-lista"/></svg><span>Playlists</span></button>
+      <button id="b-saida" class="press" hidden><svg aria-hidden="true"><use id="saida-i" href="#i-caixa"/></svg><span id="saida-t">Onde tocar</span></button>
+      <button id="b-mixer" class="press"><svg aria-hidden="true"><use href="#i-mixer"/></svg><span>Volumes</span></button>
     </div>
-   </div>
-   <div id="m-mixer" class="dentro" hidden>
-    <div class="volta"><button class="ico" data-volta aria-label="Voltar para a música"><svg aria-hidden="true"><use href="#i-voltar"/></svg></button><h2>Volume</h2></div>
-    <div class="cartao"><p id="sem-som" role="status"></p><div id="volumes"></div></div>
-   </div>
-   <div id="m-saidas" class="dentro" hidden>
-    <div class="volta"><button class="ico" data-volta aria-label="Voltar para a música"><svg aria-hidden="true"><use href="#i-voltar"/></svg></button><h2>Onde tocar</h2></div>
-    <p class="nota">Muda o som do PC inteiro.</p>
-    <div id="saidas"></div>
-    <p id="saida-aviso" class="nota" role="status"></p>
    </div>
   </section>
-  <nav id="abas" aria-label="Partes do Gust" hidden>
+  <nav id="abas" aria-label="Partes do Gust" hidden><i id="pilula"></i>
     <button data-aba="controle" aria-current="page"><svg aria-hidden="true"><use href="#i-seta"/></svg><span>Controle</span></button>
     <button data-aba="musica"><svg aria-hidden="true"><use href="#i-musica"/></svg><span>Música</span></button>
   </nav>
+  <div id="sombra"></div>
+  <div id="folha" role="dialog" aria-modal="true" aria-labelledby="folha-t">
+    <i class="alca"></i><div class="cab"><h2 id="folha-t"></h2><button id="folha-x" class="ico" aria-label="Fechar"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <div class="parte" data-parte="fila" hidden><p class="nota" id="fila-n" role="status"></p><div class="lista" id="fila"></div></div>
+    <div class="parte" data-parte="listas" hidden><p class="nota" id="listas-n" role="status"></p><div class="lista" id="listas"></div></div>
+    <div class="parte" data-parte="fontes" hidden><p class="nota">Enquanto o Spotify toca, um vídeo no navegador não tira ele daqui. Se quiser, troque você.</p><div class="lista" id="fontes"></div></div>
+    <div class="parte" data-parte="saidas" hidden><p class="nota">Muda o som do PC inteiro.</p><div class="lista" id="saidas"></div><p id="saida-aviso" class="nota" role="status"></p></div>
+    <div class="parte" data-parte="mixer" hidden><p id="sem-som" class="nota" role="status"></p><div id="volumes"></div></div>
+    <div class="parte" data-parte="conta" hidden><p class="nota">A fila, as playlists e o curtir ficam na sua conta do Spotify. Você entra uma vez, no PC, pelo site oficial. O Gust não vê a sua senha.</p><p class="nota">Sem ligar, a capa, tocar, pausar e trocar de música continuam funcionando.</p><button id="ligar-conta" class="pri">Abrir no PC</button></div>
+  </div>
 </main>
 
 <main id="guardar" class="cheia pontas" hidden>
@@ -145,15 +153,20 @@
 <main id="ajustes" hidden>
   <header><button id="fechar-ajustes" class="ico" aria-label="Voltar"><svg aria-hidden="true"><use href="#i-voltar"/></svg></button><h1>Configurações</h1></header>
   <section class="corpo rola">
-    <div class="cartao"><label for="velocidade">Velocidade do mouse</label><input id="velocidade" type="range" min="1" max="10" step="1"></div>
+    <div class="cartao"><b id="tema-t">Tema</b><div class="seg" role="group" aria-labelledby="tema-t"><button data-tema="auto">Automático</button><button data-tema="claro">Branco</button><button data-tema="escuro">Preto</button></div></div>
+    <div class="cartao"><label for="velocidade">Velocidade do mouse</label><input id="velocidade" class="fio" type="range" min="1" max="10" step="1"></div>
     <button class="cartao troca" role="switch" data-chave="vibrar"><span><b>Vibrar ao tocar</b><small>Nos cliques e nos botões</small></span><i></i></button>
     <button class="cartao troca" role="switch" data-chave="acesa"><span><b>Manter a tela acesa</b><small>Enquanto o Gust está aberto</small></span><i></i></button>
     <button class="cartao troca" role="switch" data-chave="inverter"><span><b>Inverter a rolagem</b><small>Dois dedos no touchpad</small></span><i></i></button>
+    <button class="cartao troca" role="switch" data-chave="cor"><span><b>Cor da capa</b><small>No fundo da aba Música</small></span><i></i></button>
+    <button class="cartao troca" role="switch" data-chave="anima"><span><b>Animações</b><small>E a introdução ao abrir</small></span><i></i></button>
     <button id="esquecer" class="sec">Esquecer este PC</button>
     <p id="versao" class="versao"></p>
   </section>
 </main>
-<script src="web.3f482696.js"></script>
-<script src="tela.f07088cb.js"></script>
+<div id="falou" role="status"></div>
+<div id="intro" aria-hidden="true"><i></i><i></i><i></i><i></i><svg viewBox="-2 -2 104 87"><path d="M29.17 12.97C29.17 5.66 35.48 0 43.14 0C50.95 0 56.91 6.23 56.91 12.97C56.91 20.83 50.78 26.34 42.71 26.34C31.88 26.34 24.91 32.32 24.91 40.53C24.91 49.83 35.63 56.87 46.37 56.87C60.17 56.87 66.93 46.45 66.93 40.1C66.93 32.17 75.46 24.74 83.9 24.74C93.94 24.74 100 31.84 100 38.95C100 48.14 93.78 53.49 83.9 53.49C73.41 53.49 60.1 56.08 60.1 72.81C60.1 72.46 57.65 82.8 46.28 82.8C39.8 82.8 33.25 76.97 33.25 70.37C33.25 61.56 26.7 53.49 14.2 53.49C5.01 53.49 0 47.88 0 40.53C0 34.48 5.97 28.84 13.04 28.84C21.15 28.84 29.17 21.89 29.17 12.97Z"/></svg><b><i>G</i><i>u</i><i>s</i><i>t</i></b></div>
+<script src="web.57d0b814.js"></script>
+<script src="tela.0e4b8de8.js"></script>
 </body>
 </html>
