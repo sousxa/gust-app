@@ -47,6 +47,24 @@
 | 💬 **Ouve você** | Conte um problema, com imagem ou vídeo, ou dê de 1 a 5 estrelas, dentro do próprio Gust. |
 | 🔄 **Avisa quando sai versão nova** | Você atualiza um PC com um clique, e o outro recebe dele, sem baixar de novo. |
 
+## Chegando: o celular também
+
+<p align="center">
+  <img src="imagens/celular.png" alt="Três telas do Gust no celular: o touchpad com copiar, desfazer, janelas e arrastar; os botões sendo reorganizados; e o painel com clima, processador, vídeo e memória." width="100%">
+</p>
+
+O celular vira mouse, teclado e controle do PC. **Está em teste e vem numa próxima versão:** o Gust para baixar aqui ainda não tem essa parte.
+
+| | |
+|---|---|
+| 📱 **Mouse e teclado no bolso** | Deslize para mover, toque para clicar, e escreva com o teclado do celular. Copiar, desfazer, trocar de janela e arrastar ficam a um toque. |
+| 🔘 **Botões do seu jeito** | Abra programas e sites, bloqueie o PC, tire o microfone. Segure um botão para mudar de lugar, trocar o ícone ou tirar. |
+| 🎵 **Som** | Veja a capa do que está tocando, mude o volume de cada programa e escolha a caixa ou o fone. Com a sua conta do Spotify, busque músicas e veja a fila. |
+| 📊 **Painel** | Processador, placa de vídeo, memória, internet, disco, relógio e clima, em blocos que você arruma. |
+| 🎨 **Com a sua cara** | Tema claro ou escuro, e fundos animados em seis cores. |
+
+No Android é um aplicativo. No iPhone não precisa instalar nada: ele abre pelo Safari. Os dois se conectam lendo um QR code na tela do PC, na mesma rede, e só entram depois que você permite no PC.
+
 ## Como começar
 
 <picture>
@@ -107,9 +125,9 @@ Veja o Início do Gust: ele avisa quando a rede está cheia. Pausar downloads no
 </details>
 
 <details>
-<summary><b>Funciona em Mac, Linux ou celular?</b></summary>
+<summary><b>Funciona em Mac ou Linux?</b></summary>
 <br>
-Ainda não. Por enquanto, só entre PCs com Windows.
+Ainda não. Por enquanto, só entre PCs com Windows. O controle pelo celular, Android e iPhone, está em teste.
 </details>
 
 <details>
