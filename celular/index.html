@@ -14,7 +14,7 @@
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
 <link rel="apple-touch-icon" href="icone.png">
 <link rel="icon" href="icone.png">
-<link rel="stylesheet" href="tela.506f3896.css">
+<link rel="stylesheet" href="tela.1a121af6.css">
 </head>
 <body>
 <svg hidden aria-hidden="true">
@@ -49,6 +49,15 @@
   <symbol id="i-sumiu" viewBox="0 0 24 24"><path d="M3 5h18v12H3zM8 21h8M9 8l6 6M15 8l-6 6"/></symbol>
   <symbol id="i-versao" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
   <symbol id="i-celular" viewBox="0 0 24 24"><path d="M7 2h10v20H7zM10 10l4 4M14 10l-4 4"/></symbol>
+  <symbol id="i-grade" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></symbol>
+  <symbol id="i-painel" viewBox="0 0 24 24"><path d="M4 18a9 9 0 1 1 16 0M12 14l4-5"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-jogo" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4M15 12h.01M18 13.5h.01"/></symbol>
+  <symbol id="i-cadeado" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-foto" viewBox="0 0 24 24"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-lua" viewBox="0 0 24 24"><path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10z"/></symbol>
+  <symbol id="i-voz" viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3M6 11a6 6 0 0 0 12 0M12 17v4"/></symbol>
+  <symbol id="i-nuvem" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9.5 4.3 4.3 0 0 1 17.5 18z"/></symbol>
   <symbol id="i-lista" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h9"/></symbol>
   <symbol id="i-mistura" viewBox="0 0 24 24"><path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
   <symbol id="i-repete" viewBox="0 0 24 24"><path d="M4 12V9a3 3 0 0 1 3-3h13M17 3l3 3-3 3M20 12v3a3 3 0 0 1-3 3H4M7 21l-3-3 3-3"/></symbol>
@@ -125,9 +134,26 @@
     </div>
    </div>
   </section>
+  <section id="botoes" class="corpo" hidden>
+    <div class="tit"><h2>Botões</h2><button id="b-editar" class="txt press" aria-pressed="false">Editar</button></div>
+    <p id="bt-n" class="nota" role="status"></p>
+    <div id="grade"></div>
+  </section>
+  <section id="painel" class="corpo" hidden>
+    <p id="pan-n" class="nota" role="status"></p>
+    <div id="pan" hidden>
+      <div class="dois"><div class="cx inv"><div class="hora" id="hora"></div><small id="dia"></small></div><button id="b-clima" class="cx press"><span class="hora" id="graus"></span><small id="ceu"></small></button></div>
+      <div class="tres"><div class="cx" id="c-cpu"><div class="anel"><svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="52" r="44"/><circle cx="52" cy="52" r="44" id="a-cpu" stroke-dasharray="276.5" stroke-dashoffset="276.5"/></svg><b id="n-cpu"></b></div><small>Processador</small></div><div class="cx" id="c-gpu"><div class="anel"><svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="52" r="44"/><circle cx="52" cy="52" r="44" id="a-gpu" stroke-dasharray="276.5" stroke-dashoffset="276.5"/></svg><b id="n-gpu"></b></div><small>Vídeo</small></div><div class="cx" id="c-mem"><div class="anel"><svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="52" r="44"/><circle cx="52" cy="52" r="44" id="a-mem" stroke-dasharray="276.5" stroke-dashoffset="276.5"/></svg><b id="n-mem"></b></div><small>Memória</small></div></div>
+      <div class="cx"><div class="par"><span>Internet</span><span><b id="n-rede"></b> <small>Mb/s</small></span></div><svg id="rede" viewBox="0 0 300 62" preserveAspectRatio="none" aria-hidden="true"><path/></svg></div>
+      <div class="cx" id="c-disco"><div class="par"><span id="d-nome"></span><small id="d-livre"></small></div><div class="nivel"><i id="d-barra"></i></div></div>
+      <div class="cx" id="c-pesa"><span>Pesando mais agora</span><div id="pesa"></div></div>
+    </div>
+  </section>
   <nav id="abas" aria-label="Partes do Gust" hidden><i id="pilula"></i>
     <button data-aba="controle" aria-current="page"><svg aria-hidden="true"><use href="#i-seta"/></svg><span>Controle</span></button>
+    <button data-aba="botoes"><svg aria-hidden="true"><use href="#i-grade"/></svg><span>Botões</span></button>
     <button data-aba="musica"><svg aria-hidden="true"><use href="#i-musica"/></svg><span>Música</span></button>
+    <button data-aba="painel"><svg aria-hidden="true"><use href="#i-painel"/></svg><span>Painel</span></button>
   </nav>
   <div id="sombra"></div>
   <div id="folha" role="dialog" aria-modal="true" aria-labelledby="folha-t">
@@ -137,6 +163,22 @@
     <div class="parte" data-parte="fontes" hidden><p class="nota">Enquanto o Spotify toca, um vídeo no navegador não tira ele daqui. Se quiser, troque você.</p><div class="lista" id="fontes"></div></div>
     <div class="parte" data-parte="saidas" hidden><p class="nota">Muda o som do PC inteiro.</p><div class="lista" id="saidas"></div><p id="saida-aviso" class="nota" role="status"></p></div>
     <div class="parte" data-parte="mixer" hidden><p id="sem-som" class="nota" role="status"></p><div id="volumes"></div></div>
+    <div class="parte" data-parte="novo" hidden>
+      <div class="seg" role="group" aria-label="Tipo de botão"><button data-tipo="programa">Programa</button><button data-tipo="site">Site</button><button data-tipo="teclas">Teclas</button><button data-tipo="acao">Ação</button></div>
+      <div data-t="programa"><input id="n-acha" class="campo" type="search" placeholder="Procurar" aria-label="Procurar programa" autocomplete="off"><p class="nota" id="prog-n" role="status"></p><div class="lista" id="progs"></div></div>
+      <form data-t="site"><input id="n-site" class="campo" inputmode="url" autocapitalize="off" autocomplete="off" spellcheck="false" maxlength="300" placeholder="youtube.com" aria-label="Endereço do site"><p class="nota" id="site-n" role="status"></p><button class="pri">Criar botão</button></form>
+      <form data-t="teclas"><input id="n-nome" class="campo" autocomplete="off" maxlength="40" placeholder="Nome, por exemplo Salvar" aria-label="Nome do botão"><input id="n-teclas" class="campo" autocapitalize="off" autocomplete="off" spellcheck="false" maxlength="40" placeholder="Ctrl + S" aria-label="Teclas"><p class="nota" id="teclas-n" role="status"></p><button class="pri">Criar botão</button></form>
+      <div data-t="acao"><div class="lista" id="acoes"></div></div>
+    </div>
+    <div class="parte" data-parte="botao" hidden>
+      <form id="renomeia"><input id="e-nome" class="campo" autocomplete="off" maxlength="40" aria-label="Nome do botão"><button class="pri">Salvar nome</button></form>
+      <div class="dupla"><button id="e-antes" class="sec">Para antes</button><button id="e-depois" class="sec">Para depois</button></div>
+      <button id="e-troca" class="sec">Trocar o que ele faz</button><button id="e-tira" class="sec">Tirar</button>
+    </div>
+    <div class="parte" data-parte="cidade" hidden>
+      <form id="acha-cidade"><input id="n-cidade" class="campo" autocomplete="off" maxlength="60" placeholder="Sua cidade" aria-label="Cidade"><button class="pri">Procurar</button></form>
+      <p class="nota" id="cid-n" role="status"></p><div class="lista" id="cidades"></div><button id="sem-clima" class="sec" hidden>Não mostrar o clima</button>
+    </div>
     <div class="parte" data-parte="conta" hidden><p class="nota">A fila, as playlists e o curtir ficam na sua conta do Spotify. Você entra uma vez, no PC, pelo site oficial. O Gust não vê a sua senha.</p><p class="nota">Sem ligar, a capa, tocar, pausar e trocar de música continuam funcionando.</p><button id="ligar-conta" class="pri">Abrir no PC</button></div>
   </div>
 </main>
@@ -166,7 +208,7 @@
 </main>
 <div id="falou" role="status"></div>
 <div id="intro" aria-hidden="true"><i></i><i></i><i></i><i></i><svg viewBox="-2 -2 104 87"><path d="M29.17 12.97C29.17 5.66 35.48 0 43.14 0C50.95 0 56.91 6.23 56.91 12.97C56.91 20.83 50.78 26.34 42.71 26.34C31.88 26.34 24.91 32.32 24.91 40.53C24.91 49.83 35.63 56.87 46.37 56.87C60.17 56.87 66.93 46.45 66.93 40.1C66.93 32.17 75.46 24.74 83.9 24.74C93.94 24.74 100 31.84 100 38.95C100 48.14 93.78 53.49 83.9 53.49C73.41 53.49 60.1 56.08 60.1 72.81C60.1 72.46 57.65 82.8 46.28 82.8C39.8 82.8 33.25 76.97 33.25 70.37C33.25 61.56 26.7 53.49 14.2 53.49C5.01 53.49 0 47.88 0 40.53C0 34.48 5.97 28.84 13.04 28.84C21.15 28.84 29.17 21.89 29.17 12.97Z"/></svg><b><i>G</i><i>u</i><i>s</i><i>t</i></b></div>
-<script src="web.57d0b814.js"></script>
-<script src="tela.0e4b8de8.js"></script>
+<script src="web.056a1940.js"></script>
+<script src="tela.5178a4e4.js"></script>
 </body>
 </html>
