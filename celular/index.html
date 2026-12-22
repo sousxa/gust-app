@@ -14,7 +14,7 @@
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
 <link rel="apple-touch-icon" href="icone.png">
 <link rel="icon" href="icone.png">
-<link rel="stylesheet" href="tela.5bf6f396.css">
+<link rel="stylesheet" href="tela.2fa3e2f5.css">
 </head>
 <body>
 <svg hidden aria-hidden="true">
@@ -107,7 +107,7 @@
 
 <main id="uso" hidden>
   <header>
-    <span id="ponto" class="ponto"></span><span id="pc" class="pc"></span>
+    <span id="ponto" class="ponto"></span><button id="b-pc" class="pc" disabled><span id="pc"></span><svg aria-hidden="true"><use href="#i-ir"/></svg></button>
     <button id="abrir-ajustes" class="ico" aria-label="Configurações"><svg aria-hidden="true"><use href="#i-ajustes"/></svg></button>
   </header>
   <section id="controle" class="corpo">
@@ -172,6 +172,7 @@
   <div id="sombra"></div>
   <div id="folha" role="dialog" aria-modal="true" aria-labelledby="folha-t">
     <i class="alca"></i><div class="cab"><h2 id="folha-t"></h2><button id="folha-x" class="ico" aria-label="Fechar"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <div class="parte" data-parte="pcs" hidden><p class="nota">Mouse, teclado, botões, som e painel passam a valer para o PC escolhido.</p><div class="lista" id="pcs"></div><p class="nota" id="pcs-n" role="status"></p></div>
     <div class="parte" data-parte="fila" hidden><p class="nota" id="fila-n" role="status"></p><div class="lista" id="fila"></div></div>
     <div class="parte" data-parte="listas" hidden><p class="nota" id="listas-n" role="status"></p><div class="lista" id="listas"></div></div>
     <div class="parte" data-parte="busca" hidden>
@@ -193,6 +194,7 @@
       <div class="pre"><div id="e-pre" class="bt" aria-hidden="true"></div></div>
       <form id="renomeia"><input id="e-nome" class="campo" autocomplete="off" maxlength="40" aria-label="Nome do botão"><button class="pri">Salvar nome</button></form>
       <div id="e-desenho"><small>Ícone</small><div id="icos" role="group" aria-label="Ícone do botão"></div></div>
+      <div id="e-onde" hidden><small>Em qual PC vale</small><div class="seg" id="e-pc" role="group" aria-label="Em qual PC vale"></div></div>
       <div class="dupla" id="e-lugar"><button id="e-antes" class="sec">Para antes</button><button id="e-depois" class="sec">Para depois</button></div>
       <button id="e-troca" class="sec">Trocar o que ele faz</button><button id="e-tira" class="sec">Tirar</button>
     </div>
@@ -237,9 +239,9 @@
 </main>
 <div id="falou" role="status"></div>
 <div id="intro" aria-hidden="true"><i></i><i></i><i></i><i></i><svg viewBox="-2 -2 104 87"><path d="M29.17 12.97C29.17 5.66 35.48 0 43.14 0C50.95 0 56.91 6.23 56.91 12.97C56.91 20.83 50.78 26.34 42.71 26.34C31.88 26.34 24.91 32.32 24.91 40.53C24.91 49.83 35.63 56.87 46.37 56.87C60.17 56.87 66.93 46.45 66.93 40.1C66.93 32.17 75.46 24.74 83.9 24.74C93.94 24.74 100 31.84 100 38.95C100 48.14 93.78 53.49 83.9 53.49C73.41 53.49 60.1 56.08 60.1 72.81C60.1 72.46 57.65 82.8 46.28 82.8C39.8 82.8 33.25 76.97 33.25 70.37C33.25 61.56 26.7 53.49 14.2 53.49C5.01 53.49 0 47.88 0 40.53C0 34.48 5.97 28.84 13.04 28.84C21.15 28.84 29.17 21.89 29.17 12.97Z"/></svg><b><i>G</i><i>u</i><i>s</i><i>t</i></b></div>
-<script src="web.96906c1e.js"></script>
+<script src="web.6a231460.js"></script>
 <script src="ceu.2e6c7cf0.js"></script>
 <script src="fundo.3f018fd2.js"></script>
-<script src="tela.f5e42329.js"></script>
+<script src="tela.9ff3e3b9.js"></script>
 </body>
 </html>
