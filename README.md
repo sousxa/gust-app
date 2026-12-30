@@ -28,7 +28,7 @@
     <td width="50%"><img src="imagens/senha.gif" alt="Animação: a senha do notebook bloqueado é digitada com o teclado do escritório."></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="imagens/jogo.gif" alt="Animação: com o modo jogo ligado, a mira encosta na borda da tela e não passa para o notebook. Ctrl + Alt + J desliga, e o mouse volta a passar." width="100%"></td>
+    <td colspan="2"><img src="imagens/fixo.gif" alt="Animação: com o mouse fixo em um PC, ele encosta na borda da tela e não passa para o notebook. Ctrl + Alt + J solta, e o mouse volta a passar." width="100%"></td>
   </tr>
 </table>
 
@@ -39,7 +39,7 @@
 | 🖱️ **Um mouse, todos os PCs** | O cursor atravessa de uma tela para a outra, como se fossem monitores do mesmo computador. Conecte quantos PCs quiser e arraste cada um para o lugar dele na mesa. |
 | 📋 **Copia aqui, cola lá** | Texto, imagens, arquivos e pastas inteiras. |
 | ⏸️ **Pausa com um clique** | De qualquer um dos PCs, ou com `Ctrl + Alt + Q`. |
-| 🎮 **Modo jogo** | O mouse não escapa para o outro PC no meio da partida. Liga sozinho em jogos de tela cheia, ou com `Ctrl + Alt + J`. |
+| 📌 **Mouse fixo em um PC** | O mouse não passa para o outro PC sem querer. Você liga com `Ctrl + Alt + J`, ou ele fixa sozinho quando um jogo abre em tela cheia. |
 | 🔒 **Bloqueia todos** | Um `Win + L` pode bloquear todos os PCs de uma vez. Você liga nas Configurações. |
 | 🔑 **Desbloqueia sem trocar de teclado** | Digite a senha do outro PC na tela de bloqueio dele. Você liga nas Configurações. |
 | ⚡ **Conexão direta** | Com um PC no cabo e o Wi-Fi dele livre, os dois conversam sem passar pelo roteador. Vale para um par de PCs por vez. |
@@ -61,7 +61,7 @@ O celular vira mouse, teclado e controle do PC. **Está em teste e vem numa pró
 | 🔘 **Botões do seu jeito** | Abra programas e sites, bloqueie o PC, tire o microfone. Segure um botão para mudar de lugar, trocar o ícone ou tirar. |
 | 🎵 **Som** | Veja a capa do que está tocando, mude o volume de cada programa e escolha a caixa ou o fone. Com a sua conta do Spotify, busque músicas e veja a fila. |
 | 📊 **Painel** | Processador, placa de vídeo, memória, internet, disco, relógio e clima, em blocos que você arruma. |
-| 🎨 **Com a sua cara** | Tema claro ou escuro, e fundos animados em seis cores. |
+| 🎨 **Com a sua cara** | Tema claro ou escuro, e fundos animados em oito cores. |
 
 No Android é um aplicativo. No iPhone não precisa instalar nada: ele abre pelo Safari. Os dois se conectam lendo um QR code na tela do PC, na mesma rede, e só entram depois que você permite no PC.
 
